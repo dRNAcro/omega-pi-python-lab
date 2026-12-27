@@ -6,7 +6,7 @@ Complete Python script library of the Ω-Π research project by Danijel Drnić: 
 
 Scripts keep their original directory structure. Reports and data files are not included.
 
-## Index (164 scripts)
+## Index (163 scripts)
 
 - `goals/project/files/omega-pi/eksperiment_4_grane.py`
 - `goals/project/files/omega-pi/eksperiment_conpsi_neq_phi.py`
@@ -163,7 +163,6 @@ Scripts keep their original directory structure. Reports and data files are not 
 - `proactivity/dobra-vila-test/test_dobra_vila.py`
 - `proactivity/fairy-ret-revc-test/test_fairy_ret_revc.py`
 - `proactivity/fairy2-revb-test/test_fairy2_revb.py`
-- `proactivity/glagoljica-azbuka-puna/make.py`
 - `proactivity/implementation-gate-test/test_implementation_gate.py`
 - `proactivity/k2r-revd-test/test_k2r_revd.py`
 - `proactivity/meta-ec/test_meta_ec_acceptance.py`
