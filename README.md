@@ -6,7 +6,7 @@ Complete Python script library of the Ω-Π research project by Danijel Drnić: 
 
 Scripts keep their original directory structure. Reports and data files are not included.
 
-## Index (163 scripts)
+## Index (165 scripts)
 
 - `goals/project/files/omega-pi/eksperiment_4_grane.py`
 - `goals/project/files/omega-pi/eksperiment_conpsi_neq_phi.py`
@@ -171,3 +171,5 @@ Scripts keep their original directory structure. Reports and data files are not 
 - `proactivity/rh-st1-revb1/test_rh_st1_revb1.py`
 - `proactivity/test_generacija_hipoteza.py`
 - `proactivity/test_meta_ga_v097.py`
+- `proactivity/overlap-sim/OVERLAP-SIM-01_Rev_A.py`
+- `proactivity/overlap-sim/OVERLAP-SIM-378_Rev_A.py`
