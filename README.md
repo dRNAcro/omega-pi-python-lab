@@ -1,4 +1,5 @@
 # Ω-Π Python Lab
+[![Syntax CI](https://github.com/dRNAcro/omega-pi-python-lab/actions/workflows/syntax-ci.yml/badge.svg)](https://github.com/dRNAcro/omega-pi-python-lab/actions/workflows/syntax-ci.yml)
 
 Complete Python script library of the Ω-Π research project by Danijel Drnić: core experiments, falsification tests (CT series), audits and simulations.
 
